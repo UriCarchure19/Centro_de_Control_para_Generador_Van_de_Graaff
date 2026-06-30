@@ -1,0 +1,39 @@
+{
+  "_info": "Configuración de interlocks para el sistema de control de presión y seguridad | Formato: [Limite_Amarillo (Advertencia), Limite_Rojo (Alarma)]",
+
+  "_comentario_esclavo": "========== NODO A: PLATO SUPERIOR (ESCLAVO) ==========",
+  
+  "Botella 1": [250.0, 280.0],
+  "Botella 2": [250.0, 280.0],
+  "Botella 3": [250.0, 280.0],
+  "Botella 4": [250.0, 280.0],
+  
+  "LENS": [4.0, 4.8],
+  "Variac Termovalvula": [3.0, 4.0],
+  "Arc Supp": [2.5, 3.5],
+  "MAGNET": [4.0, 4.8],
+  "Valvula De Gas": [22, 25],
+  "E_Analogico 5": [1500, 2000],
+  "Corriente de Ionizacion": [1500, 2000],
+  "E_Analogico 7": [1500, 2000],
+
+
+  "_comentario_maestro": "========== NODO B: PLATO INTERMEDIO (MAESTRO) ==========",
+  
+  "Temperatura": [35.0, 45.0],
+  "Humedad": [50.0, 70.0],
+
+  "X-filed": [4.0, 4.8],
+  "Focus": [3.0, 4.0],
+  "Extractor": [4.0, 4.8],
+  "M_Analogico 3": [1500, 2000],
+  "M_Analogico 4": [1500, 2000],
+  "M_Analogico 5": [1500, 2000],
+  "M_Analogico 6": [1500, 2000],
+  "M_Analogico 7": [1500, 2000],
+
+
+  "_comentario_default": "========== VALOR DE SEGURIDAD POR DEFECTO ==========",
+  
+  "default": [2.5, 3.0]
+}

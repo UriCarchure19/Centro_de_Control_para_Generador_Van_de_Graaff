@@ -1,0 +1,47 @@
+{
+  "esclavo": {
+    "etiqueta": "NODO A (Plato Intermedio)",
+    "analogicos": [
+      "LENS",
+      "Variac Termovalvula",
+      "Arc Supp",
+      "MAGNET",
+      "Valvula De Gas",
+      "E_Analogico 5",
+      "Corriente de Ionizacion",
+      "E_Analogico 7"
+    ],
+    "digital": "Botella_Estado",
+    "i2c": [
+      "Botella 1",
+      "Botella 2",
+      "Botella 3",
+      "Botella 4"
+    ]
+  },
+  "maestro": {
+    "etiqueta": "NODO B",
+    "analogicos": [
+      "X-filed",
+      "Focus",
+      "Extractor",
+      "M_Analogico 3",
+      "M_Analogico 4",
+      "M_Analogico 5",
+      "M_Analogico 6",
+      "M_Analogico 7"
+    ],
+    "digital": "M_Digital (Estado)",
+    "dht": ["Temperatura", "Humedad"],
+    "i2c_BMI160": [
+      "GyrX",
+      "GyrY",
+      "GyrZ",
+      "AccX",
+      "AccY",
+      "AccZ"
+    ] 
+
+
+  }
+}
