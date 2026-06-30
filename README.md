@@ -22,9 +22,4 @@ El software se diseñó bajo un esquema modular y limpio para facilitar su escal
 - `📦 almacenamiento/`: Módulo encargado de la persistencia y manipulación de archivos en disco duro (CSV).
 - `📄 main.py`: Punto de entrada principal que orquesta los hilos de comunicación y las interfaces gráficas.
 
-## 🛠️ Instalación y Requisitos
 
-1. Clona este repositorio:
-   ```bash
-   git clone [https://github.com/TU_USUARIO/CentroControl_VanDeGraaff.git](https://github.com/TU_USUARIO/CentroControl_VanDeGraaff.git)
-   cd CentroControl_VanDeGraaff
